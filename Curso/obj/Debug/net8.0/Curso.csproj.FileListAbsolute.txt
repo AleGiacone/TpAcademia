@@ -1,0 +1,11 @@
+C:\Net\TpAcademia\Curso\bin\Debug\net8.0\Curso.deps.json
+C:\Net\TpAcademia\Curso\bin\Debug\net8.0\Curso.dll
+C:\Net\TpAcademia\Curso\bin\Debug\net8.0\Curso.pdb
+C:\Net\TpAcademia\Curso\obj\Debug\net8.0\Curso.GeneratedMSBuildEditorConfig.editorconfig
+C:\Net\TpAcademia\Curso\obj\Debug\net8.0\Curso.AssemblyInfoInputs.cache
+C:\Net\TpAcademia\Curso\obj\Debug\net8.0\Curso.AssemblyInfo.cs
+C:\Net\TpAcademia\Curso\obj\Debug\net8.0\Curso.csproj.CoreCompileInputs.cache
+C:\Net\TpAcademia\Curso\obj\Debug\net8.0\Curso.dll
+C:\Net\TpAcademia\Curso\obj\Debug\net8.0\refint\Curso.dll
+C:\Net\TpAcademia\Curso\obj\Debug\net8.0\Curso.pdb
+C:\Net\TpAcademia\Curso\obj\Debug\net8.0\ref\Curso.dll

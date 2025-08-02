@@ -1,0 +1,11 @@
+C:\Net\TpAcademia\Personas\bin\Debug\net8.0\Persona.deps.json
+C:\Net\TpAcademia\Personas\bin\Debug\net8.0\Persona.dll
+C:\Net\TpAcademia\Personas\bin\Debug\net8.0\Persona.pdb
+C:\Net\TpAcademia\Personas\obj\Debug\net8.0\Persona.GeneratedMSBuildEditorConfig.editorconfig
+C:\Net\TpAcademia\Personas\obj\Debug\net8.0\Persona.AssemblyInfoInputs.cache
+C:\Net\TpAcademia\Personas\obj\Debug\net8.0\Persona.AssemblyInfo.cs
+C:\Net\TpAcademia\Personas\obj\Debug\net8.0\Persona.csproj.CoreCompileInputs.cache
+C:\Net\TpAcademia\Personas\obj\Debug\net8.0\Persona.dll
+C:\Net\TpAcademia\Personas\obj\Debug\net8.0\refint\Persona.dll
+C:\Net\TpAcademia\Personas\obj\Debug\net8.0\Persona.pdb
+C:\Net\TpAcademia\Personas\obj\Debug\net8.0\ref\Persona.dll
