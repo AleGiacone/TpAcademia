@@ -46,7 +46,7 @@ namespace WindowForms
                 
                 var confirmResult = MessageBox.Show(
                     $"¿Está seguro que desea eliminar el usuario con ID {idUsuario}?\n\nEsta acción no se puede deshacer.",
-                    "Confirmar eliminación",
+                    "Confirmar eliminación ",
                     MessageBoxButtons.YesNo,
                     MessageBoxIcon.Warning
                     );
